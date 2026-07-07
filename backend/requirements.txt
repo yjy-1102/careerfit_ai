@@ -10,3 +10,4 @@ tokenizers==0.20.3 # ChromaDB 에 필요 (버전 충돌 해결)
 requests==2.34.2 # 여러 LLM provider 호출용 (Ollama와 Mistral 호출에 필요)
 requests-oauthlib==2.0.0
 huggingface-hub # HuggingFace 사용 시 필요
+gunicorn
